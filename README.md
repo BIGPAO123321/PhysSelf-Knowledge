@@ -4,6 +4,8 @@
 
 [Read the full paper (PDF)](Robots-Know-More-Than-They-Use.pdf)
 
+**Code coming soon.**
+
 ## Research question
 
 How much of the physical information encoded in an embodied model actually guides the robot’s movements?
