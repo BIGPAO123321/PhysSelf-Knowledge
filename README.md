@@ -1,10 +1,16 @@
-# Robots Know More Than They Use: A Physical Self-Cognition Framework for Knowledge Activation and Internalization in Embodied Foundation Models
+# Robots Know More Than They Use
 
-**Qibin Gu** · Preprint
+**A Physical Self-Cognition Framework for Knowledge Activation and Internalization in Embodied Foundation Models**
 
-[Read the full paper (PDF)](Robots-Know-More-Than-They-Use.pdf)
+Qibin Gu · December 2026 · Preprint
 
-**Code coming soon.**
+[Paper (PDF)](Robots-Know-More-Than-They-Use.pdf) · [Code release](#code-release) · [Results](#selected-results) · [Citation](#citation)
+
+This is the official **PhysSelf-Knowledge** repository for the paper and its upcoming open-source implementation.
+
+## Code release
+
+**Code coming soon.** The implementation, setup instructions, and code license will be published here. To get notified, select **Watch → Custom → Releases** on this repository.
 
 ## Research question
 
@@ -19,8 +25,22 @@ Building on [PhysSelf](https://arxiv.org/abs/2612.14455), this study extends phy
 
 Across six frozen models, the fraction of lever instruction pairs in which the robot correctly switched directions rose from 5.7% to 72.4%. On a physical SO-ARM101 running GR00T N1.7 on a Jetson Orin Nano, restored memory reduced mean endpoint error from 52.16% to 21.76% of the requested turn. Median inference latency per action chunk was 415.9 ms with restored memory and 417.7 ms for the original policy.
 
-## Version
+## Citation
 
-This repository contains the manuscript. The SHA-256 digest in [SHA256SUMS](SHA256SUMS) identifies the exact PDF in this release.
+To cite the [original preprint](https://github.com/BIGPAO123321/PhysSelf-Knowledge/blob/f311f19b8fbbb66dc3b75224308e6788fa5e5cb7/Robots-Know-More-Than-They-Use.pdf), use the following BibTeX entry.
+
+```bibtex
+@misc{gu2026robots,
+  author = {Gu, Qibin},
+  title  = {Robots Know More Than They Use: A Physical Self-Cognition Framework for Knowledge Activation and Internalization in Embodied Foundation Models},
+  year   = {2026},
+  note   = {Preprint},
+  url    = {https://github.com/BIGPAO123321/PhysSelf-Knowledge/blob/f311f19b8fbbb66dc3b75224308e6788fa5e5cb7/Robots-Know-More-Than-They-Use.pdf}
+}
+```
+
+## Manuscript
+
+[SHA256SUMS](SHA256SUMS) contains the SHA-256 checksum of the paper PDF.
 
 Copyright © 2026 Qibin Gu. All rights reserved.
